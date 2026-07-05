@@ -1,0 +1,14 @@
+# Python backend dependencies
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+python-multipart>=0.0.9
+
+# NLP
+nltk>=3.8.1
+transformers>=4.38.0
+torch>=2.1.0
+sentencepiece>=0.1.99
+sacremoses>=0.0.53
+
+# Data
+pandas>=2.0.0
